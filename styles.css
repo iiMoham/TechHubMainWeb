@@ -1,0 +1,369 @@
+@import url('https://fonts.googleapis.com/css2?family=Garet&display=swap');
+
+body {
+    margin: 0;
+    background: linear-gradient(to bottom right, #1a2262,#080c2b, #192053);
+    min-height: 100vh;
+    font-family: 'Garet', Arial, sans-serif;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: flex-start;
+    overflow-x: hidden;
+}
+
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 10px 20px;
+    width: 100%;
+    background-color: rgba(255, 255, 255, 0.2);
+    position: relative;
+    top: 0;
+    z-index: 100;
+}
+
+.navbar img {
+    height: 50px;
+}
+
+.macbook {
+    margin-top: 50px; /* space below navbar */
+    background: white;
+    border-radius: 10px;
+    padding: 0;
+    width: 850px;
+    height: 600px;/* was 500*/
+    box-shadow: 0 15px 50px rgba(0, 0, 0, 0.5);
+    overflow: hidden;
+    z-index: 2;
+  }
+  
+  .macbar {
+    background: #e5e5e5;
+    padding: 12px 16px;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+  }
+  
+  .circle {
+    width: 12px;
+    height: 12px;
+    border-radius: 50%;
+  }
+  
+  .circle.red {
+    background: #ff5f57;
+  }
+  
+  .circle.yellow {
+    background: #ffbd2e;
+  }
+  
+  .circle.green {
+    background: #28ca42;
+  }
+  
+  .mac-content {
+    background: white;
+    padding: 10px;
+    text-align: center;
+    
+  }
+  
+  
+  .game-grid {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 40px;
+  }
+  
+  .game-grid-row {
+   display: flex;
+   justify-content: center;
+   gap: 32px; /* Space between boxes */
+   }
+  
+ .game-box {
+   background: #49779c89;
+   border-radius: 12px;
+   width: 176px;
+   height: 144px;
+   cursor: pointer;
+   transition: transform 0.2s, background 0.2s;
+   box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1);
+   display: flex;
+   align-items: center;
+   justify-content: center;
+
+   }
+        
+  .game-box:hover {
+   transform: scale(1.05);
+   background: #3f455d93;
+   }
+
+  .game-link {
+    text-decoration: none;
+    display: block;
+    color: inherit;
+  }
+
+  .game-link:hover {
+    text-decoration: none;
+  }
+
+  .game-icon {
+    font-size: 50px;
+    color: #2e377c;
+    opacity: 0.85;
+    transition: transform 0.3s ease, opacity 0.3s ease;
+  }
+
+  .game-box:hover .game-icon {
+    transform: scale(1.15);
+    opacity: 1;
+    color: #1a2262;
+  }
+
+  .game-title {
+    font-family: 'VT323', monospace;
+    font-size: 24px; 
+    color: #2e377c;   
+    margin-top: 8px; 
+    text-align: center;
+    
+  }
+
+.textContainer {
+  display: inline-block;
+}
+
+.text {
+  letter-spacing: 1px;
+  font-family: 'VT323', monospace;
+  border-right: 5px solid;
+  white-space: nowrap;
+  overflow: hidden;
+  font-size: 30px;
+  padding: 1px;
+  color: #2e377c;  
+}
+
+@keyframes cursor {
+  50% { border-color: transparent; }
+}
+
+.spline-fixed {
+  position: absolute;
+  top: 50%;
+  left: calc(50% + 330px); 
+  transform: translateY(-50%);
+  width: 300px;
+  height: 300px;
+  z-index: 5;
+}  
+
+.analytics-game-title {
+  font-family: 'VT323', monospace;
+  font-size: 24px; 
+  color: #2e377c;   
+  margin-top: 8px; 
+  text-align: center;
+  
+}
+
+.analytics-grid {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 40px;
+}
+
+.analytics-grid-row {
+ display: flex;
+ justify-content: center;
+ gap: 32px; /* Space between boxes */
+ }
+
+.analytics-box {
+ background: #49779c89;
+ border-radius: 12px;
+ width: 176px;
+ height: 144px;
+ cursor: pointer;
+ transition: transform 0.2s, background 0.2s;
+ box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1);
+ display: flex;
+ align-items: center;
+ justify-content: center;
+
+ }
+      
+ .analyticsTextContainer {
+  display: inline-block;
+}
+
+.analyticsText {
+  letter-spacing: 1px;
+  font-family: 'VT323', monospace;
+  border-right: 5px solid;
+  white-space: nowrap;
+  overflow: hidden;
+  font-size: 30px;
+  padding: 1px;
+  color: #2e377c;  
+}
+
+/* Dashboard Styles */
+.dashboard-container {
+  position: relative;
+}
+
+.dashboard-box {
+  overflow: hidden;
+  padding: 8px;
+}
+
+.dashboard-content {
+  width: 100%;
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-start;
+  align-items: center;
+  font-size: 11px;
+  color: #2e377c;
+  font-family: 'VT323', monospace;
+}
+
+.loading {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  height: 100%;
+  font-size: 14px;
+  color: #2e377c;
+  font-family: 'VT323', monospace;
+}
+
+.dashboard-header {
+  font-weight: bold;
+  font-size: 12px;
+  margin-bottom: 4px;
+  text-align: center;
+  color: #1a2262;
+}
+
+.dashboard-stats {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+  width: 100%;
+  font-size: 10px;
+}
+
+.stat-row {
+  display: flex;
+  justify-content: space-between;
+  padding: 1px 4px;
+  background: rgba(255, 255, 255, 0.3);
+  border-radius: 3px;
+  margin-bottom: 1px;
+}
+
+.stat-label {
+  font-weight: bold;
+  color: #1a2262;
+}
+
+.stat-value {
+  color: #2e377c;
+  font-weight: bold;
+}
+
+.dashboard-chart {
+  width: 100%;
+  height: 40px;
+  margin-top: 4px;
+  display: flex;
+  align-items: end;
+  justify-content: center;
+  gap: 2px;
+}
+
+.chart-bar {
+  background: linear-gradient(to top, #2e377c, #49779c);
+  border-radius: 2px;
+  min-width: 8px;
+  transition: all 0.3s ease;
+}
+
+.chart-bar:hover {
+  background: linear-gradient(to top, #1a2262, #3f455d);
+}
+
+.error-message {
+  color: #ff5f57;
+  font-size: 10px;
+  text-align: center;
+  padding: 4px;
+}
+
+/* Donut Chart Styles */
+.donut-chart {
+  width: 80px;
+  height: 80px;
+  margin: 8px auto;
+  position: relative;
+}
+
+.donut-chart svg {
+  width: 100%;
+  height: 100%;
+  transform: rotate(-90deg);
+}
+
+.donut-segment {
+  fill: none;
+  stroke-width: 12;
+  transition: stroke-width 0.3s ease;
+}
+
+.donut-segment:hover {
+  stroke-width: 14;
+}
+
+.donut-center {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  text-align: center;
+  font-size: 10px;
+  font-weight: bold;
+  color: #2e377c;
+}
+
+.donut-legend {
+  display: flex;
+  justify-content: center;
+  gap: 8px;
+  margin-top: 4px;
+  font-size: 8px;
+}
+
+.legend-item {
+  display: flex;
+  align-items: center;
+  gap: 2px;
+}
+
+.legend-color {
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+}
